@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Mostafa Samy
 - 👀 I’m interested in Robotics and AI
-- 🌱 I’m currently learning Mechatronics engineering
+- 🌱 I’m currently studying Mechatronics engineering
 
 <!---
 Mostafa-Samy-Mohammed/Mostafa-Samy-Mohammed is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
